@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marketing-audit-registry",
+  "iv": "5yO6jMtsNIqJBh0W",
+  "authTag": "f39zEHmJCu04u_nmZ8AjBw",
+  "ciphertext": "tlK5beG2UaMbpSyiiyCsNo7XQb79fBBXfs0ECyhzfPK_4w6xRfdViG1xQX4XwB-i7T6fnl8cmNFbww-sBDoUE5ab-FHBjWgURlFIwS3o2hBffW5U14qm06o-xERW_JzOIm-BSc1g2aiJhFOXwCIbHJCFuYUj8wAEBq0njRAOUoA0YkrdIJMKWS7Y9YKZwzMY66y4XPsjRj1G_v0QIrZR31Yu3snQye6kxGI5WY64CwRsPOzOieFeSCi1YBIGpzzJ42lmXF5ZSGsaBupyiG3ekbLm1HLKsJEshoplAr4v6CSersWmg41bl78AaYrkS4v3QvCizidxxUP-3w2CLMhJiXY_1qgmJ3T5mlN5-dvuuHlXuqt7O80VElAESMwljuH22oc_VFbRgMfpn05VVBtYz7Cu9kQ9PApT-Wz1IkAMI2cVz5K_axBPFZ5WdVBOuTKSttmMn8e8hEejSTypeEvaPIy4kzlLUA0vv1VxgpInvghJ41N_4BHP3816pz4A9il_T2y0izSgC5OFnHpZIomLdU3V0XDuPjkuyL6Vxcv4RCNFaF86FGzjSfJF-cFGT0ULt0KLsEWhYOm_Iz5HEneaz9vCS2VFVJP0bFfLwTuJNG5JG37YmJg97uSR-pZDOkx3w4qAe6tIWQQBBWcBmNTZPmBvm-zrOWf0dlQ21uvGB52yGTYAiwPCg3no-y55VVhQkkkvfFqIA1ktkYSJwT68HBeZji0WKoRW4hs-bhYiPaTRoh7cVZlibeLvPpeBYh7uignjbPyeKgkIpQ",
+  "encryptedAt": "2026-12-11T09:44:46.021Z"
+}
